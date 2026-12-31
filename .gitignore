@@ -1,0 +1,17 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and temporary files
+*~
+*.bak
+*.tmp
+*.swp
+*.swo
+*.log
+
+# LEGO Mindstorms / LeoCAD backup and export artifacts
+*.rbt.bak
+*.lcd
+*.ldcad.bak
